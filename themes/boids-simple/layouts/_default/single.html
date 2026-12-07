@@ -1,0 +1,24 @@
+{{ define "main" }}
+<article>
+    <h1>{{ .Title }}</h1>
+    <div class="post-meta">
+        {{ .Date.Format "2006-01-02" }}
+        {{ if .Tags }}
+        · 
+        {{ range .Tags }}
+            <a href="{{ "/tags/" | relLangURL }}{{ . | urlize }}">#{{ . }}</a>
+        {{ end }}
+        {{ end }}
+    </div>
+    
+    <div style="margin-top: 2rem; line-height: 1.8;">
+        {{ .Content }}
+    </div>
+</article>
+
+<hr style="margin: 3rem 0; border: none; border-top: 1px solid #eee;">
+
+<div style="font-size: 0.9rem; color: #666;">
+    <p><a href="/">← 모든 발견으로 돌아가기</a></p>
+</div>
+{{ end }}

@@ -1,0 +1,10 @@
+baseURL = "https://boids.work/"
+languageCode = "ko"
+title = "boids"
+theme = "boids-simple"
+
+[params]
+  defaultTheme = "light"
+
+[outputs]
+  home = ["HTML", "JSON"]

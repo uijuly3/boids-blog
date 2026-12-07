@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://boids.work/</loc>
+    <lastmod>2026-12-07T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://boids.work/posts/</loc>
+    <lastmod>2026-12-07T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://boids.work/tags/</loc>
+    <lastmod>2026-12-07T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://boids.work/tags/%EB%94%94%EC%9E%90%EC%9D%B8/</loc>
+    <lastmod>2026-12-07T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://boids.work/tags/%EB%B0%9C%EA%B2%AC/</loc>
+    <lastmod>2026-12-07T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://boids.work/posts/today-01/</loc>
+    <lastmod>2026-12-07T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://boids.work/tags/%EC%A1%B0%EB%AA%85/</loc>
+    <lastmod>2026-12-07T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://boids.work/categories/</loc>
+  </url>
+</urlset>

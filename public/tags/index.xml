@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tags on boids</title>
+    <link>https://boids.work/tags/</link>
+    <description>Recent content in Tags on boids</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>ko</language>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://boids.work/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>디자인</title>
+      <link>https://boids.work/tags/%EB%94%94%EC%9E%90%EC%9D%B8/</link>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://boids.work/tags/%EB%94%94%EC%9E%90%EC%9D%B8/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>발견</title>
+      <link>https://boids.work/tags/%EB%B0%9C%EA%B2%AC/</link>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://boids.work/tags/%EB%B0%9C%EA%B2%AC/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>조명</title>
+      <link>https://boids.work/tags/%EC%A1%B0%EB%AA%85/</link>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://boids.work/tags/%EC%A1%B0%EB%AA%85/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,14 @@
+{{ define "main" }}
+<section class="posts">
+    {{ range .Pages }}
+    <article>
+        <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+        <div class="post-meta">
+            {{ .Date.Format "2006-01-02" }}
+        </div>
+        <p>{{ .Summary }}</p>
+        <a href="{{ .RelPermalink }}">계속 읽기 →</a>
+    </article>
+    {{ end }}
+</section>
+{{ end }}
